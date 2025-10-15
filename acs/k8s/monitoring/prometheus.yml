@@ -1,0 +1,3 @@
+﻿# Arquivo YAML de exemplo
+version: '3.8'
+services: {}
